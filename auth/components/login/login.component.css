@@ -1,0 +1,128 @@
+/* Container with vertical layout */
+.container {
+  display: flex;
+  flex-direction: column; /* stack welcome text above card */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe6eb, #fddde6);
+  font-family: 'Poppins', sans-serif;
+
+  /* Cute heart background */
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(255, 192, 203, 0.25) 8px, transparent 0),
+    radial-gradient(circle at 60px 60px, rgba(255, 182, 193, 0.2) 8px, transparent 0);
+  background-size: 80px 80px;
+}
+
+
+/* Welcome text styling */
+.welcome-text {
+  margin-bottom: 20px;
+  text-align: left;   /* stays aligned left */
+  width: 100%;
+  max-width: 380px;   /* match card width */
+  animation: fadeIn 1.2s ease-in-out; /* fade-in effect */
+}
+
+.welcome-text h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+  color: #d81b60;
+}
+
+.welcome-text h1 span {
+  color: #c2185b;
+}
+
+.welcome-text p {
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  color: #6a1b3a;
+  opacity: 0.85;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Card styling */
+mat-card {
+    width: 380px;
+    padding: 2rem;
+    border-radius: 18px;
+    background: #fffafc; /* very soft pink-white */
+    box-shadow: 0 6px 15px rgba(255, 182, 193, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+mat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(255, 182, 193, 0.4);
+}
+
+/* Title */
+mat-card-title {
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #d81b60; /* rose pink */
+    margin-bottom: 1.2rem;
+}
+
+/* Form fields */
+mat-form-field {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+mat-label {
+    color: #ad1457 !important;
+    font-weight: 500;
+}
+
+/* Inputs */
+input[matInput] {
+    font-size: 1rem;
+    padding: 10px;
+}
+
+/* Password visibility toggle */
+button[mat-icon-button] {
+    color: #d81b60;
+}
+
+/* Submit button */
+button[mat-raised-button] {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #f48fb1, #f06292); /* soft pink gradient */
+    color: white;
+    box-shadow: 0 4px 10px rgba(216, 27, 96, 0.35);
+    transition: all 0.3s ease;
+}
+button[mat-raised-button]:hover {
+    background: linear-gradient(90deg, #f06292, #f48fb1);
+    box-shadow: 0 6px 14px rgba(216, 27, 96, 0.45);
+    transform: translateY(-2px);
+}
+
+/* Card actions */
+mat-card-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+mat-card-actions button {
+    font-weight: 500;
+    color: #d81b60 !important;
+}
